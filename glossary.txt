@@ -1,0 +1,139 @@
+# English game name = name Chinese players use
+# One per line. Lines starting with # are ignored. Edit freely.
+
+Colonial / Colonials = 绿军
+Warden / Wardens = 蓝军
+Assembly Materials I-V = 1-5 级板
+Construction Materials = CM
+Processed Construction Materials = PCM
+Steel Construction Materials = SCM
+Enriched Oil = 浓缩油
+
+# Colonial tanks
+H-5 Hatchet = 轻坦
+H-10 Pelekys = LTD
+H-19 Vulcan = 喷火坦克
+H-8 Kranesca = 加速轻坦
+HA-1 Sagaris = 防空坦克
+85K-b = 85KB
+85K-a = 85KA
+85V-g Talos = 85VG
+86K-a Bardiche = 86KA
+86K-c Ranseur = 86KC
+90T-v Nemesis = 轮突
+HC-2 Scorpion = 突击蝎
+HC-7 Ballista = 突击虎
+Lance-25 Hasta = BTD
+Lance-46 Sarissa = SPG
+Lance-50 Lampades = 防空BT
+O-75b Ares = 超坦
+
+# Warden tanks
+Devitt Mk. III = 轻坦
+Ironhide = 铁皮
+Devitt-Caine MMR = 迫击炮坦克
+Silverhand Mk. IV = 银手
+Silverhand Chieftain = 突击虎
+Lordscar = STD
+Gallagher Brigand = 30巡洋
+Outlaw = 40巡洋
+Highwayman = AT巡洋
+Thornfall = 萝卜巡洋
+Noble Widow = HTD
+Firebrand = 喷火HTD
+King Spire = 侦察坦
+King Gallant = 30侦察
+King Jester = 火箭弹车
+Flood Mk. I = BT
+Juggernaut = 喷火BT
+Veilcleave = 防空BT
+Cullen Predator = 超坦
+
+# Colonial light vehicles
+T3 Xiphos = AC
+T5 Percutio = ATAC
+T8 Gemini = RPGAC
+T12 Actaeon = 机枪坦
+T13 Deioneus = 火箭车
+T14 Vesta = 喷火小坦克
+T20 Ixion = 30mm小坦克
+HH-a Javelin = 半履带
+HH-b Hoplite = 重型半履带
+HH-d Peltast = 迫击炮半履带
+R-1 Hauler = 卡车
+R-5b Sisyphus = 加速卡车
+R-9 Speartip = 机枪卡车
+R-17 Retiarius = 喀秋莎
+AU-A150 Taurine Rigger = 重卡
+
+# Warden light vehicles
+O'Brien V.110 = AC
+V.113 Gravekeeper = 萝卜AC
+V.121 Highlander = 履带AC
+V.130 Wild Jack = 喷火AC
+Niska Mk. I = 半履带
+Mk. II Blinder = ATHT
+Mk. III Scar Twin = 双机枪半履带
+Niska-Rycker Mk. IX Skycaller = 火箭弹半履带
+Dunne Transport = 卡车
+Landrunner = 履带卡车
+Leatherback = 装甲卡车
+Cnute Cliffwrest = 重卡
+
+# Neutral / trains
+Packmule Flatbed = 板车
+Tempest Cannon RA-2 = 列车炮
+BMS Black Bolt = 火车头
+BMS Mineseeker = 小火车头
+BMS Holdout = 步兵车厢
+BMS Bloodtender = 医疗车厢
+Aegis Steelbreaker K5a = 绿军装甲列车
+O'Brien Warsmith v.215 = 蓝军装甲列车
+Rockhold = 煤车
+Linerunner = 小平板车厢
+Railtruck = 小集装箱车厢
+Tinderbox = 小液罐车厢
+Stowheel = 小棚车厢
+Longrider = 平板车厢
+Roadhouse = 守车
+
+# Chat slang / abbreviations (from foxhole.wiki.gg/wiki/Slang). Keep the
+# abbreviation and add the meaning when it helps.
+bmats / bmat = Basic Materials（基础材料）
+rmats / rmat = Refined Materials（精炼材料）
+shirts / SS = Soldier Supplies（士兵补给）
+vets / vet = 老兵 / 升级载具
+QRF = 快速支援
+VP = 胜利点
+RB = 遗迹基地
+TH = 城镇基地
+BB = 地堡基地
+BoB = 边境基地
+FOB = 前进基地
+SC = 风暴炮
+RSC / TSC = 铁路 / Tempest 风暴炮
+CG = 海岸炮
+IC = 情报中心
+MPF = 量产工厂
+MPT = 量产坦克
+SH = 安全屋
+UF = 地下要塞
+WT = 瞭望塔
+FA = 野战炮
+FAT = 野战反坦克炮
+FMG = 野战机枪
+ISGG / ISGP = 步兵支援炮驻防点 / 碉堡
+ATG = 反坦克炮驻防点
+MGG = 机枪驻防点
+AT = 反坦克
+AA = 防空
+HE = 高爆
+arty = 火炮
+logi = 后勤
+LARP = 角色扮演（也用来嘲讽）
+NDZ = 禁止空投区
+RDZ = 快速衰减区
+CV = 建造车
+ACV = 高级建造车
+CE = 建造设备
+LUV = 轻型越野车

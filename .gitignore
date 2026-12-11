@@ -1,0 +1,12 @@
+# Personal settings: contains your API key. NEVER commit.
+config.json
+
+# Runtime output (other players' names, your screen)
+*.log
+debug_*.png
+
+# Game text extracted from your own install (Siege Camp's content)
+official_terms.tsv
+
+__pycache__/
+*.pyc
